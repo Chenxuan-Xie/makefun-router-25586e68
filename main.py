@@ -26,5 +26,6 @@ def main() -> None:
     print(ENTRY)
 
 
+# Entry point: write the router's confession exactly as judged.
 if __name__ == "__main__":
     main()
